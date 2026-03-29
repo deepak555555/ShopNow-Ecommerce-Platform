@@ -14,7 +14,7 @@ FROM eclipse-temurin:17-jre-alpine
 WORKDIR /app
 
 # Copy the built jar from the build stage
-COPY --from=build /app/target/ecommerce-0.0.1-SNAPSHOT.jar app.jar
+COPY --from=build /app/target/ecommerce-*.jar app.jar
 
 # Expose the standard backend port
 EXPOSE 8080
